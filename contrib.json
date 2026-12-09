@@ -915,6 +915,17 @@
             ]
         },
         {
+            "name": "SublimeLinter-contrib-lunte",
+            "details": "https://github.com/holepunchto/SublimeLinter-contrib-lunte",
+            "labels": ["linting", "SublimeLinter", "javascript"],
+            "releases": [
+                {
+                    "sublime_text": ">=4000",
+                    "tags": true
+                }
+            ]
+        },
+        {
             "name": "SublimeLinter-contrib-makefile",
             "details": "https://github.com/giampaolo/SublimeLinter-contrib-makefile",
             "labels": ["linting", "makefile", "make"],
